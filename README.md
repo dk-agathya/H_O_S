@@ -7,7 +7,7 @@ Hospital Optimization Solution is an AI/ML based solution tailored to address th
 The repository can be cloned locally to access the files. 
 
 1. Login to GitHub with the given user credentials
-2. NAvigate to the following repository
-   
+2. Navigate to the following repository
+    `https://github.com/dk-agathya/H_O_S.git`
 3. Use the follownbg command to clone the repository for collaboration or to use with your project.
-   `https://github.com/dk-agathya/H_O_S.git`
+  
