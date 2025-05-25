@@ -1,2 +1,7 @@
 # H_O_S
 Documentation Repository Developed for HOS_BloomValue and is meant only for evaluation purposes
+## About Hospital Optinization Solution
+Hospital Optimization Solution is an AI/ML based solution tailored to address the following optimizatio requirements for the users, providers and the adminsitrative team of the hospital solutions. 
+
+##  HOW TO DOWNLOAD THIS BUNDLE 
+The repository can be cloned locally to access the files. 
