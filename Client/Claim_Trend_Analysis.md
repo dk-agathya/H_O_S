@@ -27,8 +27,8 @@ Steps:
 1. Login to the **Hospital Optimization Solution** using the valid user credentials. The dashboard appears.
 2. Select "Claim Trend Analysis Module. The "Claim Trend Analysis" dashbaord appears.
 
-![Dashboard](/Images/CTA-Dashboard-fullview.png) 
-Figure1. Dashboard Overview
+ ![Dashboard](/Images/CTA-Dashboard-fullview.png) <br>
+  Figure1. Dashboard Overview
 
 ## Factors on which the Claimn Trend Analysis can be performed are enlisted: 
 1. Service Date 
@@ -159,7 +159,7 @@ The Claims Frequency Type pie chart shows the different types of claims frequenc
 
 ### Claims by DRG Type 
 ![Dashboard](/Images/CDRGTYPE.png)
-Figure. 8 Claims Drug Type
+<br> Figure. 8 Claims Drug Type
 
 The claims based on the drug type enables the users to evaluate the utilization of drugs or impact of drugs that helps users understand what medications can be claimed successfully. 
 
